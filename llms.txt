@@ -1,0 +1,8 @@
+# Ashu Takkar — Intuitive Tarot Card Reader
+> Official website for Ashu Takkar (ashutakkartarorcardreader.in) — Intuitive Tarot Card Readings, Vastu Consultancy & Practical Tarot Courses (Ludhiana, Punjab & Online Worldwide).
+
+- Live URL: https://creovoai-puneet.github.io/ashutakkar-tarot/
+- Custom Domain Target: https://ashutakkartarorcardreader.in/
+- Services: Single Question Clarity (₹299), Love & Marriage Reading (₹599), Career & Finance Reading (₹799), NRI Consultation (₹999), Complete Life Path & Vastu (₹1,299), Intuitive Tarot Mastery Course (₹4,999).
+- Languages: English, Hindi, Punjabi.
+- Contact: puneettakkar293@gmail.com
